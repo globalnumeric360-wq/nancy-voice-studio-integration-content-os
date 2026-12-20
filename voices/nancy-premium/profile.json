@@ -1,0 +1,33 @@
+{
+  "id": "nancy-premium",
+  "label": "Narratrice premium posée (provisoire, à valider à l'écoute)",
+  "origin": "design",
+  "lang": "French",
+  "instruct": "Voix féminine, adulte d'environ trente-cinq ans, timbre chaleureux et posé, médium, débit modéré, ton expert, clair et confiant, diction soignée, style narration documentaire premium, sans emphase excessive",
+  "design_seed": 42,
+  "ref_text": "Dans une entreprise, chaque décision commerciale repose sur une question simple : qu'est-ce qui pousse réellement un client à acheter ? La réponse est souvent plus subtile qu'on ne le pense.",
+  "ref_audio": "",
+  "gen_seed": 7,
+  "temp": null,
+  "tags": [
+    "defaut",
+    "féminine",
+    "posée",
+    "experte",
+    "premium",
+    "chaleureuse",
+    "claire"
+  ],
+  "usages": [
+    "éducation",
+    "storytelling",
+    "conversion",
+    "psychologie",
+    "marketing",
+    "stratégie",
+    "électrochoc"
+  ],
+  "notes": "Choisie techniquement parmi 4 aperçus (graines 11/23/42/77). Hauteur médiane ~173 Hz. Validation à l'écoute par Nancy requise.",
+  "ref_sha256": "d713ee3946cf17d6",
+  "rights": ""
+}

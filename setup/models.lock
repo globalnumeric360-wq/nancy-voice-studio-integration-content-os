@@ -1,0 +1,6 @@
+# Modèles Qwen3-TTS GGUF — source : https://huggingface.co/Serveurperso/Qwen3-TTS-GGUF
+# Révision figée + SHA-256 officiels (LFS). Format : fichier  sha256  taille
+revision b7ee2e8c7459c3bea99da23e3d178125a7d1713c
+qwen-talker-1.7b-voicedesign-Q4_K_M.gguf 7605ed0cc5e72059f27468c27f70c070e05d1cc0c7b1c76bfb9cba717a59eee3 1182630816
+qwen-talker-1.7b-base-Q4_K_M.gguf ea393ebaf2167ea23ce9fc18b093822851358a950d7075cd47ab4f6ce23e887d 1219245248
+qwen-tokenizer-12hz-Q8_0.gguf 1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94 291150624

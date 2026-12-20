@@ -1,0 +1,19 @@
+# Jamais d'audio, de modèle ni de référence vocale privée dans Git
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.gguf
+*.spk
+*.rvq
+*.mp4
+voices/*/private/
+apercus/
+sortie-voix/
+lot-voix/
+_travail/
+__pycache__/
+*.pyc
+.env
+livrables/

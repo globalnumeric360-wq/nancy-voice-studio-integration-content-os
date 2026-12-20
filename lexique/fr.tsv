@@ -1,0 +1,33 @@
+# Lexique de prononciation CONTENT OS (français).
+# Format : terme<TAB>prononciation<TAB>[ci = insensible à la casse]
+# Ne s'applique qu'au script PHONÉTIQUE (moteur vocal). Les sous-titres gardent l'écriture originale.
+# Ajoute une ligne dès qu'un mot est mal prononcé (signalé par le contrôle Whisper ou à l'écoute).
+PME	pé-èm-eu
+PMEs	pé-èm-eu
+FCFA	francs cé-èf-a
+CFA	cé-èf-a
+IA	i-a
+CTA	cé-té-a
+CRM	cé-èr-èm
+ROI	èr-o-i
+B2B	bé-tou-bé
+B2C	bé-tou-cé
+SaaS	sasse
+WhatsApp	ouatsape	ci
+TikTok	tik-tok	ci
+Mobile Money	mobile mo-né	ci
+e-mail	i-mèl	ci
+email	i-mèl	ci
+inbox	in-boks	ci
+checklist	tchèk-liste	ci
+lead magnet	lid magnète	ci
+leads	lidz	ci
+lead	lid	ci
+growth	grôs	ci
+marketing	markèting	ci
+storytelling	storitèlingue	ci
+startup	start-eupe	ci
+startups	start-eupes	ci
+Libreville	Libreville
+Port-Gentil	Port-Gentil
+SOBRAGA	Sobraga
